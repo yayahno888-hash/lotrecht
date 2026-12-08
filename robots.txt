@@ -4,4 +4,4 @@ Disallow: /_render/
 Disallow: /_alt/
 Disallow: /blender/
 
-Sitemap: https://lotrecht-bau.de/sitemap.xml
+Sitemap: https://yayahno888-hash.github.io/lotrecht/sitemap.xml
