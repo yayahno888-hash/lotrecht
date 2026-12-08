@@ -1,0 +1,49 @@
+# LOTRECHT Bau · Netlify (statisch, kein Build-Framework)
+# Deploy: netlify deploy --prod   (vorher einmal: netlify login, netlify init)
+
+[build]
+  command = "sh tools/dist.sh"
+  publish = "dist"
+
+# Seite nicht gefunden → eigene Baustellen-404
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# Bildfolgen, Intro, Projektbilder, Schriften: lange cachen (neue Versionen über ?v=; manifest.json
+# wird mit cache: 'no-cache' geladen, also trotzdem jedes Mal geprüft)
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/public/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Access-Control-Allow-Origin = "*"
+# CSS und JS: werden per ?v= versioniert
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+# HTML immer frisch, Sicherheits-Header für alle Seiten
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

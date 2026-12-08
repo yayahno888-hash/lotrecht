@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOTRECHT Bau · Häuser schlüsselfertig, im Lot gebaut</title>
+<meta name="description" content="LOTRECHT Bau plant und baut Einfamilienhäuser und Villen schlüsselfertig zum Festpreis. Ein Vertrag, ein Bauleiter, ein Termin. Konzeptprojekt mit fiktiven Firmenangaben.">
+<link rel="canonical" href="https://lotrecht-bau.de/">
+<meta name="theme-color" content="#0B1016">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="LOTRECHT Bau">
+<meta property="og:title" content="LOTRECHT Bau · Häuser, im Lot gebaut">
+<meta property="og:description" content="Einfamilienhäuser und Villen schlüsselfertig zum Festpreis. Aktuelles Projekt: Villa Poing.">
+<meta property="og:url" content="https://lotrecht-bau.de/">
+<meta property="og:image" content="https://lotrecht-bau.de/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo-var-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="img/villa/hero-2000.webp" media="(min-width: 821px)">
+<link rel="preload" as="image" href="img/villa/hero-1100.webp" media="(max-width: 820px)">
+<link rel="stylesheet" href="css/villa.css?v=4">
+<link rel="stylesheet" href="css/lot.css?v=7">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script type="module" src="js/lot.js?v=2"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "LOTRECHT Bau GmbH",
+  "description": "Einfamilienhäuser und Villen schlüsselfertig zum Festpreis. Konzeptprojekt mit fiktiven Angaben.",
+  "url": "https://lotrecht-bau.de/",
+  "telephone": "+49 421 6930287-0",
+  "email": "anfrage@lotrecht-bau.de",
+  "address": {"@type": "PostalAddress", "streetAddress": "Westkai 14", "postalCode": "28217", "addressLocality": "Bremen", "addressCountry": "DE"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<!-- Ladebildschirm: Lotfaden fällt, Zähler läuft -->
+<div class="vl vl--lot" aria-hidden="true">
+  <span class="vl__plumb"><i></i><svg viewBox="0 0 20 30"><path d="M3 0h14l-7 30z" fill="currentColor"/></svg></span>
+  <span class="vl__word">LOTRECHT</span>
+  <span class="vl__count">000</span>
+  <span class="vl__sub">Hochbau · Schlüsselfertig</span>
+</div>
+
+<header class="vh">
+  <a class="vh__logo" href="#top" aria-label="LOTRECHT Bau, zur Startseite">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2V17" stroke="currentColor" stroke-width="2.6"/><path d="M12 17h16L20 38z" fill="currentColor"/></svg>
+    <span>LOTRECHT</span>
+  </a>
+  <nav class="vh__nav" aria-label="Hauptnavigation">
+    <a href="#projekt">Projekt</a>
+    <a href="#leistungen">Leistungen</a>
+    <a href="#ablauf">Ablauf</a>
+    <a href="#fragen">Fragen</a>
+  </nav>
+  <a class="pill pill--glass vh__cta" href="#anfrage" data-action="anfrage">Anfrage <span aria-hidden="true">→</span></a>
+</header>
+
+<main id="main">
+  <!-- 1 · Hero: Schriftzug hinter dem Haus, beim Scrollen das Leitbild Wort für Wort -->
+  <section class="hx" id="top" aria-label="LOTRECHT Bau">
+    <div class="hx__stage">
+      <div class="fly__hero hx__hero">
+        <picture>
+          <source media="(max-width: 820px)" srcset="img/villa/hero-1100.webp">
+          <img class="fly__bg" src="img/villa/hero-2000.webp" alt="Weiße Villa in Poing am Abend, gebaut im Lot" width="2000" height="2130" fetchpriority="high">
+        </picture>
+        <h1 class="fly__title hx__title" aria-label="LOTRECHT Bau"><span class="fly__word">LOTRECHT</span></h1>
+        <picture>
+          <source media="(max-width: 820px)" srcset="img/villa/hero-cut-1100.webp">
+          <img class="fly__cut" src="img/villa/hero-cut-2000.webp" alt="" width="2000" height="2130" aria-hidden="true">
+        </picture>
+        <div class="fly__shade" aria-hidden="true"></div>
+      </div>
+      <div class="hx__dim" aria-hidden="true"></div>
+      <div class="fly__intro hx__intro">
+        <p class="fly__kicker">Hochbau &amp; Schlüsselfertigbau</p>
+        <p class="fly__lead">Wir bauen Häuser aus einer Hand. Ein Vertrag, ein Festpreis, ein Bauleiter. Und am Ende ein Haus, das im Lot ist.</p>
+        <div class="hx__ctas">
+          <a class="pill pill--light" href="poing.html">Projekt Poing ansehen <span aria-hidden="true">↗</span></a>
+          <a class="pill pill--glass" href="#anfrage" data-action="anfrage">Anfrage</a>
+        </div>
+      </div>
+      <p class="fly__hint hx__hint" aria-hidden="true"><i></i>Scrollen</p>
+      <p class="hx__say" aria-label="Wir planen, bauen und übergeben Häuser, die im Lot sind. Vom ersten Strich bis zum Schlüssel.">
+        <span>Wir planen, bauen und übergeben Häuser, die</span> <em>im Lot</em> <span>sind. Vom ersten Strich bis zum Schlüssel.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 2 · Laufband wie bei VIGA -->
+  <div class="band" aria-hidden="true">
+    <div class="band__row">
+      <span>Schlüsselfertig</span><b>=</b><span class="o">Rohbau</span><b>=</b><span>Ausbau</span><b>=</b><span class="o">Sanierung</span><b>=</b><span>Festpreis</span><b>=</b>
+      <span>Schlüsselfertig</span><b>=</b><span class="o">Rohbau</span><b>=</b><span>Ausbau</span><b>=</b><span class="o">Sanierung</span><b>=</b><span>Festpreis</span><b>=</b>
+    </div>
+  </div>
+
+  <!-- 3 · Das eine echte Projekt: Bild öffnet sich vom Rahmen auf Vollbild -->
+  <section class="pj" id="projekt" aria-labelledby="pj-title">
+    <div class="pj__stage">
+      <div class="pj__head">
+        <p class="sx__idx"><b>01</b> Unser Projekt</p>
+        <p class="pj__note">Echte Fotos. Kein Rendering.</p>
+      </div>
+      <figure class="pj__frame">
+        <img src="img/villa/r1-2000.webp" srcset="img/villa/r1-1100.webp 1100w, img/villa/r1-2000.webp 2000w" sizes="100vw" alt="Villa Poing von der Gartenseite am Abend" width="2000" height="1500" loading="lazy">
+      </figure>
+      <div class="pj__shade" aria-hidden="true"></div>
+      <div class="pj__copy">
+        <p class="pj__kicker">Residenz 01 · Poing bei München</p>
+        <h2 class="pj__title" id="pj-title"><small>Villa</small>Poing</h2>
+        <dl class="pj__facts">
+          <div><dd>205 m²</dd><dt>Wohnfläche</dt></div>
+          <div><dd>2</dd><dt>Geschosse</dt></div>
+          <div><dd>KfW 55</dd><dt>Energie</dt></div>
+          <div><dd>7</dd><dt>Räume</dt></div>
+        </dl>
+        <a class="pill pill--light" href="poing.html">Rundgang starten <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Räume: horizontale Fahrt -->
+  <section class="rooms" aria-label="Räume der Villa Poing">
+    <div class="rooms__stage">
+      <div class="rooms__head">
+        <p class="sx__idx"><b>02</b> Innen</p>
+        <h2 class="sx__title">Jeder Raum.<br>Im Lot.</h2>
+      </div>
+      <div class="rooms__track">
+        <figure class="rc"><img src="img/villa/r17-1100.webp" alt="Eingang mit Garderobe" loading="lazy" width="1100" height="825"><figcaption><small>Der</small>Eingang</figcaption></figure>
+        <figure class="rc"><img src="img/villa/r15-1100.webp" alt="Halle mit Kamin und Treppe" loading="lazy" width="1100" height="825"><figcaption><small>Die</small>Halle</figcaption></figure>
+        <figure class="rc"><img src="img/villa/r19-1100.webp" alt="Küche mit Kupferleuchten" loading="lazy" width="1100" height="825"><figcaption><small>Küche &amp;</small>Essen</figcaption></figure>
+        <figure class="rc"><img src="img/villa/r3-1100.webp" alt="Galerie mit Oberlicht" loading="lazy" width="1100" height="825"><figcaption><small>Die</small>Galerie</figcaption></figure>
+        <figure class="rc"><img src="img/villa/r12-1100.webp" alt="Schlafzimmer" loading="lazy" width="1100" height="825"><figcaption><small>Das</small>Schlafzimmer</figcaption></figure>
+        <figure class="rc"><img src="img/villa/r5-1100.webp" alt="Bad mit freistehender Wanne" loading="lazy" width="1100" height="825"><figcaption><small>Das</small>Bad</figcaption></figure>
+        <a class="rc rc--more" href="poing.html"><span>Ganzer<br>Rundgang</span><i aria-hidden="true">↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Leistungen -->
+  <section class="sx" id="leistungen" aria-labelledby="sv-title">
+    <div class="sx__head">
+      <p class="sx__idx"><b>03</b> Leistungen</p>
+      <h2 class="sx__title" id="sv-title">Ein Vertrag.<br>Ein Festpreis.<br><em>Ein Bauleiter.</em></h2>
+    </div>
+    <ol class="sv">
+      <li><span class="sv__no">01</span><b class="sv__name">Schlüsselfertig</b><p>Vom Bauantrag bis zum Schlüssel. Sie ziehen ein, wir haben alles koordiniert.</p></li>
+      <li><span class="sv__no">02</span><b class="sv__name">Rohbau</b><p>Bodenplatte, Wände, Decken, Dach. Maßhaltig auf zwei Millimeter je Geschoss.</p></li>
+      <li><span class="sv__no">03</span><b class="sv__name">Ausbau</b><p>Fenster, Technik, Böden, Bäder. Alle Gewerke nach einem Terminplan.</p></li>
+      <li><span class="sv__no">04</span><b class="sv__name">Sanierung</b><p>Bestand erhalten, Energie sparen, Grundriss öffnen.</p></li>
+    </ol>
+  </section>
+
+  <!-- 6 · Ablauf -->
+  <section class="ab" id="ablauf" aria-labelledby="ab-title">
+    <div class="ab__stage">
+      <div class="sx__head">
+        <p class="sx__idx"><b>04</b> Ablauf</p>
+        <h2 class="sx__title" id="ab-title">So entsteht<br>Ihr Haus.</h2>
+      </div>
+      <div class="ab__line" aria-hidden="true"><i></i></div>
+      <ol class="ab__steps">
+        <li><span>01</span><b>Gespräch</b><p>Grundstück, Wünsche, Budget. Nach zwei Werktagen haben Sie eine erste Einschätzung.</p></li>
+        <li><span>02</span><b>Planung &amp; Festpreis</b><p>Entwurf, Genehmigung, Angebot. Der Preis steht, bevor gebaut wird.</p></li>
+        <li><span>03</span><b>Bau</b><p>Ein Bauleiter, ein Terminplan. Jeden Monat ein schriftlicher Baustand.</p></li>
+        <li><span>04</span><b>Übergabe</b><p>Abnahme mit Protokoll. Mängel beheben wir innerhalb von 60 Tagen.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7 · Fragen -->
+  <section class="sx fq" id="fragen" aria-labelledby="fq-title">
+    <div class="sx__head">
+      <p class="sx__idx"><b>05</b> Fragen</p>
+      <h2 class="sx__title" id="fq-title">Gut zu wissen.</h2>
+    </div>
+    <div class="fq__list">
+      <details><summary>Bauen Sie wirklich zum Festpreis?<i aria-hidden="true"></i></summary><p>Ja. Grundlage ist die Genehmigungsplanung. Nachträge gibt es nur, wenn Sie selbst etwas ändern möchten.</p></details>
+      <details><summary>Wie lange dauert ein Einfamilienhaus?<i aria-hidden="true"></i></summary><p>Vom Spatenstich bis zur Übergabe rechnen wir mit 10 bis 14 Monaten. Den Termin legen wir im Vertrag fest.</p></details>
+      <details><summary>Wie läuft die Zusammenarbeit ab?<i aria-hidden="true"></i></summary><p>Erstgespräch, Kostenrahmen, Angebot mit Festpreis, Vertrag. Danach haben Sie einen Bauleiter als festen Ansprechpartner.</p></details>
+      <details><summary>Helfen Sie bei Fördermitteln?<i aria-hidden="true"></i></summary><p>Ja. Wir planen auf Effizienzhaus-Standard und stellen die Nachweise für KfW-Programme mit Ihrem Energieberater zusammen.</p></details>
+      <details><summary>Ist die Villa Poing ein echtes Haus?<i aria-hidden="true"></i></summary><p>Ja, alle Bilder sind Fotos eines gebauten Hauses, kein Rendering. LOTRECHT selbst ist ein Konzeptprojekt; die Firmenangaben sind erfunden.</p></details>
+    </div>
+  </section>
+
+  <!-- 8 · Kontakt -->
+  <section class="ct" id="anfrage" aria-labelledby="ct-title">
+    <div class="ct__head">
+      <p class="sx__idx"><b>06</b> Kontakt</p>
+      <h2 class="ct__title" id="ct-title">Ihr Haus.<br><em>Im Lot.</em></h2>
+    </div>
+    <div class="ct__grid">
+      <ul class="ct__direct" role="list">
+        <li><span>Telefon</span><a href="tel:+4942169302870">0421 6930 287-0</a></li>
+        <li><span>E-Mail</span><a href="mailto:anfrage@lotrecht-bau.de">anfrage@lotrecht-bau.de</a></li>
+        <li><span>Adresse</span><address>LOTRECHT Bau GmbH<br>Westkai 14, 28217 Bremen</address></li>
+        <li><span>Bürozeiten</span><p>Mo–Do 7:30–17:00<br>Fr 7:30–14:00</p></li>
+      </ul>
+      <form class="form" id="anfrage-form" novalidate aria-describedby="form-hint">
+        <p class="form__hint" id="form-hint">Felder mit * sind Pflicht</p>
+        <div class="form__grid">
+          <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required><p class="field__err" id="f-name-err" aria-live="polite"></p></div>
+          <div class="field"><label for="f-mail">E-Mail *</label><input id="f-mail" name="email" type="email" autocomplete="email" required><p class="field__err" id="f-mail-err" aria-live="polite"></p></div>
+          <div class="field"><label for="f-tel">Telefon *</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9+()/\s-]{6,}"><p class="field__err" id="f-tel-err" aria-live="polite"></p></div>
+          <div class="field"><label for="f-art">Vorhaben *</label>
+            <select id="f-art" name="projektart" required><option value="">Bitte wählen</option><option>Einfamilienhaus</option><option>Villa</option><option>Doppelhaus</option><option>Sanierung</option><option>Sonstiges</option></select>
+            <p class="field__err" id="f-art-err" aria-live="polite"></p></div>
+          <div class="field field--full"><label for="f-msg">Nachricht *</label><textarea id="f-msg" name="nachricht" rows="4" required minlength="20" placeholder="Grundstück, Wohnfläche, gewünschter Einzug …"></textarea><p class="field__err" id="f-msg-err" aria-live="polite"></p></div>
+          <div class="field field--full field--check"><input id="f-dsgvo" name="datenschutz" type="checkbox" required><label for="f-dsgvo">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden. *</label><p class="field__err" id="f-dsgvo-err" aria-live="polite"></p></div>
+        </div>
+        <div class="form__foot">
+          <button class="pill pill--light form__submit" type="submit"><span class="form__label">Anfrage senden</span> <span aria-hidden="true">→</span></button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="form__done" hidden tabindex="-1">
+          <h3>Danke. Wir melden uns innerhalb von zwei Werktagen.</h3>
+          <button class="pill pill--glass" type="button" data-form-reset>Neue Anfrage</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="vf">
+  <p>© 2026 LOTRECHT Bau · Konzeptprojekt, fiktive Firmenangaben · Fotos: WeberHaus Musterhaus Poing</p>
+  <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Villa Poing · LOTRECHT Bau</title>
+<meta name="description" content="Residenz 01: eine weiße Villa in Poing bei München. Ein Flug ins Haus und durch alle Räume.">
+<meta name="theme-color" content="#08131A">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo-var-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="img/villa/hero-2000.webp" media="(min-width: 821px)">
+<link rel="preload" as="image" href="img/villa/hero-1100.webp" media="(max-width: 820px)">
+<link rel="stylesheet" href="css/villa.css?v=4">
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script type="module" src="js/villa.js?v=4"></script>
+</head>
+<body>
+
+<!-- Ladebildschirm -->
+<div class="vl" aria-hidden="true">
+  <svg class="vl__mark" viewBox="0 0 40 40"><path d="M20 2V17" stroke="currentColor" stroke-width="2.4"/><path d="M12 17h16L20 38z" fill="currentColor"/></svg>
+  <span class="vl__name">VILLA&nbsp;POING</span>
+  <span class="vl__bar"><i></i></span>
+</div>
+
+<header class="vh">
+  <a class="vh__logo" href="index.html" aria-label="LOTRECHT Bau, Startseite">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2V17" stroke="currentColor" stroke-width="2.6"/><path d="M12 17h16L20 38z" fill="currentColor"/></svg>
+    <span>LOTRECHT</span>
+  </a>
+  <nav class="vh__nav" aria-label="Seitennavigation">
+    <a href="#rundgang">Rundgang</a>
+    <a href="#villa">Die Villa</a>
+    <a href="#analyse">Grundriss</a>
+    <a href="#kontakt">Lage</a>
+  </nav>
+  <a class="vh__tel" href="tel:+494210000000">+49 421 000 00 00</a>
+</header>
+
+<main>
+  <!-- 1 + 2: Hero und Flug durch das Haus, eine gepinnte Bühne -->
+  <section class="fly" id="top" aria-label="Villa Poing, Flug ins Haus">
+    <div class="fly__stage">
+      <div class="fly__hero">
+        <picture>
+          <source media="(max-width: 820px)" srcset="img/villa/hero-1100.webp">
+          <img class="fly__bg" src="img/villa/hero-2000.webp" alt="Weiße Villa in Poing am Abend, alle Fenster beleuchtet" width="2000" height="2130" fetchpriority="high">
+        </picture>
+        <h1 class="fly__title" aria-label="Poing"><span class="fly__word">POING</span></h1>
+        <picture>
+          <source media="(max-width: 820px)" srcset="img/villa/hero-cut-1100.webp">
+          <img class="fly__cut" src="img/villa/hero-cut-2000.webp" alt="" width="2000" height="2130" aria-hidden="true">
+        </picture>
+        <div class="fly__shade" aria-hidden="true"></div>
+        <div class="fly__intro">
+          <p class="fly__kicker">Residenz 01 · Poing bei München</p>
+          <p class="fly__lead">Ein weißer Kubus, gefasst von einem Rahmen aus Dach und Stütze. 205 m², zwei Geschosse, Licht in jedem Raum.</p>
+          <a class="pill pill--light" href="#rundgang">Rundgang starten <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="fly__hint" aria-hidden="true"><i></i>Scrollen</p>
+      </div>
+
+      <div class="fly__rooms" id="rundgang">
+        <div class="room" data-label="Der|Eingang" data-focus="50% 50%"><img data-src="r17" alt="Eingang mit Garderobe und Leuchtring"></div>
+        <div class="room" data-label="Die|Halle" data-focus="40% 50%"><img data-src="r15" alt="Halle mit Kamin vor der Treppe"></div>
+        <div class="room" data-label="Wohnen am|Feuer" data-focus="45% 50%"><img data-src="r18" alt="Essplatz und Sessel am Kamin"></div>
+        <div class="room" data-label="Küche &amp;|Essen" data-focus="35% 50%"><img data-src="r19" alt="Kücheninsel mit Pendelleuchten in Kupfer"></div>
+        <div class="room" data-label="Küche &amp;|Essen" data-same data-focus="45% 50%"><img data-src="r20" alt="Kücheninsel mit Barhockern"></div>
+        <div class="room" data-label="Die|Galerie" data-focus="55% 50%"><img data-src="r3" alt="Flur im Obergeschoss mit Oberlicht"></div>
+        <div class="room" data-label="Das|Schlafzimmer" data-focus="35% 50%"><img data-src="r12" alt="Schlafzimmer mit Lamellenwand"></div>
+        <div class="room" data-label="Das|Bad" data-focus="60% 50%"><img data-src="r5" alt="Freistehende Wanne im Bad"></div>
+        <div class="room" data-label="Das|Bad" data-same data-focus="40% 50%"><img data-src="r7" alt="Doppelwaschtisch mit rundem Spiegel"></div>
+        <div class="room" data-label="Das|Arbeitszimmer" data-focus="40% 50%"><img data-src="r11" alt="Arbeitszimmer mit Schreibtisch am Fenster"></div>
+      </div>
+
+      <div class="fly__ui" aria-hidden="true">
+        <p class="fly__crumb"><svg viewBox="0 0 40 40"><path d="M20 2V17" stroke="currentColor" stroke-width="3"/><path d="M12 17h16L20 38z" fill="currentColor"/></svg>Residenz 01 <b>·</b> <span>Die Villa</span></p>
+        <a class="pill pill--glass fly__back" href="#top" tabindex="-1">Zurück nach draußen <span>×</span></a>
+        <h2 class="fly__label"><span class="l1"><i></i></span><span class="l2"><i></i></span></h2>
+        <p class="fly__count"><span class="c-now">01</span> / <span class="c-all">08</span></p>
+        <span class="fly__progress"><i></i></span>
+      </div>
+      <div class="fly__flash" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 3: Die Villa, danach Analyse / Leitidee / Raumfunktion auf schrägen Flächen -->
+  <section class="lan" id="villa" aria-label="Die Villa">
+    <div class="lan__stage">
+      <img class="lan__bg" src="img/villa/r1-2000.webp" srcset="img/villa/r1-1100.webp 1100w, img/villa/r1-2000.webp 2000w" sizes="100vw" alt="Die Villa am Abend von der Gartenseite" loading="lazy" width="2000" height="1500">
+      <div class="lan__shade" aria-hidden="true"></div>
+      <nav class="lan__nav" aria-label="Kapitel">
+        <a href="#analyse">Analyse</a><a href="#analyse">Leitidee</a><a href="#analyse">Raumfunktion</a><a href="#rundgang">Innen</a><a href="#kontakt">Umgebung</a>
+        <a class="pill pill--glass" href="#rundgang">Rundgang ansehen <span>↗</span></a>
+      </nav>
+      <div class="lan__text">
+        <p class="lan__crumb">Residenz 01 · Poing</p>
+        <h2 class="lan__title"><small>Die</small>Villa</h2>
+        <p class="lan__loc">Poing · Bayern</p>
+        <p class="lan__p">Ein Kubus in Weiß, über dem ein Rahmen aus Dachplatte und Stütze schwebt. Unten öffnet sich das Haus über Eck zum Garten, oben schützt die Auskragung den Balkon. Abends wird das Haus zur Laterne.</p>
+        <dl class="lan__meta">
+          <div><dt>Baujahr</dt><dd>2023</dd></div>
+          <div><dt>Bauweise</dt><dd>Holzständer, verputzt</dd></div>
+          <div><dt>Energie</dt><dd>KfW 55</dd></div>
+        </dl>
+      </div>
+
+      <!-- schräge helle Fläche: Analyse -->
+      <div class="lan__panel lan__panel--a" id="analyse">
+        <div class="pa">
+          <p class="pa__h">Analyse</p>
+          <div class="pa__grid">
+            <svg class="pa__map" viewBox="0 0 420 260" aria-label="Lageplan: Grundstück mit Haus, Straße im Süden, S-Bahn im Norden" role="img">
+              <g fill="none" stroke="#33413f" stroke-width="1.2">
+                <path d="M0 214 C120 206 260 222 420 208" stroke-width="7" stroke="#cfd6d2"/>
+                <path d="M0 214 C120 206 260 222 420 208" stroke-dasharray="6 7"/>
+                <path d="M0 36 L420 30" stroke-dasharray="2 4"/>
+                <path d="M140 70 H300 V190 H140Z" stroke-dasharray="4 3"/>
+                <path d="M180 96 H262 V156 H180Z" fill="#33413f" fill-opacity=".9"/>
+                <path d="M170 86 H272 V166 H170Z"/>
+                <path d="M262 156 L292 182"/>
+                <circle cx="70" cy="120" r="18"/><circle cx="96" cy="150" r="12"/><circle cx="350" cy="110" r="22"/><circle cx="372" cy="150" r="13"/>
+              </g>
+              <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#33413f">
+                <text x="8" y="26">S-BAHN · 6 MIN</text><text x="8" y="240">BERGFELDSTRASSE</text>
+                <text x="308" y="80">GRUNDSTÜCK</text><text x="308" y="94">812 M²</text>
+                <path d="M388 252 V226 M381 234 L388 224 L395 234" stroke="#33413f" fill="none"/><text x="384" y="260" font-size="9">N</text>
+              </g>
+            </svg>
+            <dl class="pa__nums">
+              <div><dd>205 m²</dd><dt>Wohnfläche</dt></div>
+              <div><dd>7</dd><dt>Räume</dt></div>
+              <div><dd>13,07 × 19,99</dd><dt>Außenmaß in m</dt></div>
+              <div><dd>25 km</dd><dt>bis München</dt></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <!-- schräges braunes Band: Leitidee + Raumfunktion -->
+      <div class="lan__panel lan__panel--b">
+        <div class="pb">
+          <div class="pb__idea">
+            <p class="pb__h">Leitidee</p>
+            <p class="pb__sub">Ein Rahmen, der das Haus fasst</p>
+            <ul>
+              <li><b>01</b> Dach und Stütze bilden ein Tor zum Garten.</li>
+              <li><b>02</b> Glas über Eck löst die Wand auf.</li>
+              <li><b>03</b> Oben Rückzug, unten offen.</li>
+            </ul>
+            <svg class="pb__iso" viewBox="0 0 300 220" aria-label="Isometrische Linienzeichnung der Villa" role="img">
+              <g fill="none" stroke="#f3eee6" stroke-width="1.3" stroke-linejoin="round">
+                <path d="M40 92 L150 40 L270 92 L160 146Z"/>
+                <path d="M40 92 V104 L160 158 L270 104 V92"/>
+                <path d="M160 146 V158"/>
+                <path d="M52 104 V196 L64 202 V110"/>
+                <path d="M64 110 L160 156"/>
+                <path d="M80 116 V188 L160 226 V150"/><path d="M160 226 L246 184 V108"/>
+                <path d="M92 150 L160 182 L236 146"/>
+                <path d="M100 160 V186 M120 170 V196 M140 178 V206 M180 170 V200 M204 160 V190 M224 150 V180" stroke-opacity=".7"/>
+                <path d="M100 128 V146 M124 138 V158 M196 136 V154 M220 126 V144" stroke-opacity=".7"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="lan__panel lan__panel--c">
+        <div class="pc">
+          <p class="pc__h">Raum&shy;funktion</p>
+          <div class="pc__rows">
+            <figure><img src="img/villa/r18-1100.webp" alt="Erdgeschoss: Wohnen und Essen am Kamin" loading="lazy" width="1100" height="825"><figcaption>EG · Wohnen, Kochen, Essen</figcaption></figure>
+            <figure><img src="img/villa/r12-1100.webp" alt="Obergeschoss: Schlafzimmer" loading="lazy" width="1100" height="825"><figcaption>OG · Schlafen, Bad, Arbeiten</figcaption></figure>
+          </div>
+          <p class="pc__p">Der Kamin teilt das Erdgeschoss in Halle und Wohnen, ohne eine Tür zu brauchen. Die Treppe steigt im Licht des Oberlichts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vk" id="kontakt">
+    <p class="vk__kicker">Ihr Haus</p>
+    <h2 class="vk__title">So genau bauen<br>wir auch Ihres.</h2>
+    <a class="pill pill--light" href="index.html#kontakt">Projekt anfragen <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+
+<footer class="vf">
+  <p>© LOTRECHT Bau · Konzeptprojekt · Fotos: WeberHaus Musterhaus Poing</p>
+  <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+</body>
+</html>

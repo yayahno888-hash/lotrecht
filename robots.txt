@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /_render/
+Disallow: /_alt/
+Disallow: /blender/
+
+Sitemap: https://lotrecht-bau.de/sitemap.xml

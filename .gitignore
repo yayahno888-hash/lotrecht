@@ -1,0 +1,13 @@
+# Arbeitsdateien, nicht Teil der Website
+blender/
+renders/
+source/
+_render/
+_material/
+_alt/
+_portfolio/
+.claude/
+NEXT_*.md
+PROMPTS.md
+__pycache__/
+*.blend1
